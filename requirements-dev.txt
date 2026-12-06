@@ -1,0 +1,2 @@
+# Rust/PyO3 extension build tooling. Python tests use the standard library.
+maturin>=1.9.4,<2.0

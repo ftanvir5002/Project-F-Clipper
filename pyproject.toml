@@ -1,0 +1,14 @@
+[build-system]
+requires = ["maturin>=1.9.4,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "fclipper-engine"
+version = "0.1.0"
+description = "Optional Rust acceleration bridge for F-Clipper"
+requires-python = ">=3.10"
+
+[tool.maturin]
+manifest-path = "rust/Cargo.toml"
+python-source = "."
+module-name = "fclipper_engine._native"
